@@ -1,0 +1,1 @@
+Place your own shoe motion video here as shoe-motion.mp4. See README.md for the HTML snippet.
